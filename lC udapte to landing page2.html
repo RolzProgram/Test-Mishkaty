@@ -1,0 +1,119 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>LMS Quick Tips</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        <![CDATA[
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'custom-red': '#DC2626',
+                        'custom-blue': '#1E3A8A'
+                    }
+                }
+            }
+        }
+        ]]>
+    </script>
+</head>
+<body class="bg-white min-h-screen">
+    <!-- Quick Tips Section -->
+    <section class="py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-custom-blue mb-4">Quick Tips to Get Started</h3>
+                <p class="text-lg text-gray-600">Follow these simple steps to make the most of your learning experience</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Tip 1 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow border border-gray-100">
+                    <div class="w-12 h-12 bg-custom-red rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">👤</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-custom-blue mb-3">Complete Your Profile</h4>
+                    <p class="text-gray-600 mb-4">Add your photo, bio, and learning goals to personalize your experience and connect with fellow learners.</p>
+                    <button class="text-custom-red font-medium hover:underline">Update Profile →</button>
+                </div>
+
+                <!-- Tip 2 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow border border-gray-100">
+                    <div class="w-12 h-12 bg-custom-red rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">📚</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-custom-blue mb-3">Browse Your Courses</h4>
+                    <p class="text-gray-600 mb-4">Explore your enrolled courses, check upcoming deadlines, and see your progress at a glance.</p>
+                    <button class="text-custom-red font-medium hover:underline">View Courses →</button>
+                </div>
+
+                <!-- Tip 3 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow border border-gray-100">
+                    <div class="w-12 h-12 bg-custom-red rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">🔔</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-custom-blue mb-3">Set Up Notifications</h4>
+                    <p class="text-gray-600 mb-4">Stay on track with assignment reminders, course updates, and important announcements.</p>
+                    <button class="text-custom-red font-medium hover:underline">Manage Alerts →</button>
+                </div>
+
+                <!-- Tip 4 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow border border-gray-100">
+                    <div class="w-12 h-12 bg-custom-red rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">🌟</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-custom-blue mb-3">Learning Opportunities</h4>
+                    <p class="text-gray-600 mb-4">Discover new courses, workshops, and training programs to expand your skills and advance your career.</p>
+                    <a href="https://mishkatysb.sabacloud.com/Saba/Web_spf/EU2TNB0225/pages/pagelistview/pgcnt000000000011751" target="_blank" class="text-custom-red font-medium hover:underline inline-block">Explore Opportunities →</a>
+                </div>
+
+                <!-- Tip 5 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow border border-gray-100">
+                    <div class="w-12 h-12 bg-custom-red rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">📱</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-custom-blue mb-3">Download Mobile App</h4>
+                    <p class="text-gray-600 mb-4">Learn on the go with our mobile app. Access courses, submit assignments, and stay connected anywhere.</p>
+                    <button class="text-custom-red font-medium hover:underline">Get the App →</button>
+                </div>
+
+                <!-- Tip 6 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow border border-gray-100">
+                    <div class="w-12 h-12 bg-custom-red rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">🎯</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-custom-blue mb-3">Track Your Progress</h4>
+                    <p class="text-gray-600 mb-4">Monitor your learning journey with detailed progress reports and achievement badges.</p>
+                    <button class="text-custom-red font-medium hover:underline">View Progress →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        <![CDATA[
+        // Add click handlers for all buttons to show they work
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                // Create a subtle feedback effect
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = 'scale(1)';
+                }, 100);
+                
+                // Show a friendly message for demo purposes
+                const originalText = this.textContent;
+                this.textContent = 'Coming soon!';
+                setTimeout(() => {
+                    this.textContent = originalText;
+                }, 1500);
+            });
+        });
+        ]]>
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'964a2772b551f8a8',t:'MTc1MzQzMDc0Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
